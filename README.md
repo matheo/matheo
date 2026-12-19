@@ -1,6 +1,6 @@
 ### 👋 Hi there! I'm Mateo!
 
-Senior Frontend Architect | AI-Native Engineer
+Building triempo.app | Senior Frontend Architect | AI-Native Engineer
 
 I'm a creative and result-driven Senior Web Developer building enterprise-grade web applications with Angular and Nx.
 Over 9,000 registered hours on Upwork delivering complex, long-term software projects.
